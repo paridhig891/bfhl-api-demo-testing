@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bfhl-api
+    runtime: java
+    buildCommand: mvn clean package -DskipTests
+    startCommand: java -jar target/bfhl-api.jar
+    envVars:
+      - key: PORT
+        value: 8080
