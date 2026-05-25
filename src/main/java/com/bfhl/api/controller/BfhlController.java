@@ -15,7 +15,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 @RestController
-@RequestMapping("/")
+@RequestMapping("/bfhl")
 public class BfhlController {
 
     private final BfhlService bfhlService;
